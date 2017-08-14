@@ -13,3 +13,5 @@ Connect the relay to the back of your garage door opener (usually the 2 left scr
 
 ![relay wiring](http://www.driscocity.com/wp-content/uploads/2014/05/relaywires.jpg) 
 ![garage door opener](http://www.driscocity.com/wp-content/uploads/2014/05/opener.jpg)
+
+Thanks to [Driscocity's Idiots Guide to a Raspberry Pi Garage Door Opener](http://www.driscocity.com/idiots-guide-to-a-raspberry-pi-garage-door-opener/)
