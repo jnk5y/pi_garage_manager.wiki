@@ -1,5 +1,5 @@
 # Pi Garage Manager Wiring Diagrams
-Go here to read how to setup your pi software - [Pi Garage Manager README](https://github.com/jnk5y/pi-garage-manager/blob/master/README.md)
+Go here to read how to setup your pi software - [Pi Garage Manager README](https://github.com/jnk5y/pi_garage_manager/blob/master/README.md)
 
 Here is the pi pin out for the raspberry pi A rev 2
 
